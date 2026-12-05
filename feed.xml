@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Antes do Expediente</title>
+    <link>https://jamesperes.github.io/antes-do-expediente/</link>
+    <atom:link href="https://jamesperes.github.io/antes-do-expediente/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</description>
+    <language>pt-BR</language>
+    <podcast:guid>56430a54-3bae-5410-ad2b-8d03f8f2be2c</podcast:guid>
+    <lastBuildDate>Sat, 05 Dec 2026 06:35:56 -0300</lastBuildDate>
+    <itunes:author>James Peres</itunes:author>
+    <itunes:owner>
+      <itunes:name>James Peres</itunes:name>
+      <itunes:email>james.peres.s@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</itunes:summary>
+    <itunes:image href="https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg"/>
+    <image><url>https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg</url><title>Antes do Expediente</title><link>https://jamesperes.github.io/antes-do-expediente/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Antes do Expediente — 05/12/2026</title>
+      <description>Mercado Livre nega o suposto vazamento de dados de clientes que viralizou no X, e até agora não há provas públicas; Take-Two cita lançamento comercial de GTA 6 no PC ao derrubar quase 14 mil ports piratas; Muse, o agente de IA da Meta, mostra quem não te segue de volta no Instagram; Drake faz show grátis no Fortnite hoje, às 16h; Motorola Signature 27 chega às lojas na terça (8); notebooks podem ficar até 30% mais caros em 2027, diz a IDC; e o Claude Code ajuda a destravar uma RTX 3050, que ganha 18% de desempenho.</description>
+      <itunes:summary>Mercado Livre nega o suposto vazamento de dados de clientes que viralizou no X, e até agora não há provas públicas; Take-Two cita lançamento comercial de GTA 6 no PC ao derrubar quase 14 mil ports piratas; Muse, o agente de IA da Meta, mostra quem não te segue de volta no Instagram; Drake faz show grátis no Fortnite hoje, às 16h; Motorola Signature 27 chega às lojas na terça (8); notebooks podem ficar até 30% mais caros em 2027, diz a IDC; e o Claude Code ajuda a destravar uma RTX 3050, que ganha 18% de desempenho.</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 06:35:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-05</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-05.mp3" length="24497466" type="audio/mpeg"/>
+      <itunes:duration>00:12:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 04/12/2026</title>
+      <description>NASA junta 30 anos de imagens num vídeo de 30 segundos da supernova de Tycho, com onda de choque a 8 milhões de km/h; Muse, agente de IA da Meta, chega ao Brasil com versão grátis e uso pelo WhatsApp; Amazon, Apple, Google, Microsoft e outras big techs se unem pela criptografia pós-quântica; Jovi Y600 Pro chega ao Brasil com bateria de 10.000 mAh; EA revela o jogo do Homem de Ferro para 2027; Telegram ganha feed de canais; Fitbit Air vira a pulseira sem tela mais vendida.</description>
+      <itunes:summary>NASA junta 30 anos de imagens num vídeo de 30 segundos da supernova de Tycho, com onda de choque a 8 milhões de km/h; Muse, agente de IA da Meta, chega ao Brasil com versão grátis e uso pelo WhatsApp; Amazon, Apple, Google, Microsoft e outras big techs se unem pela criptografia pós-quântica; Jovi Y600 Pro chega ao Brasil com bateria de 10.000 mAh; EA revela o jogo do Homem de Ferro para 2027; Telegram ganha feed de canais; Fitbit Air vira a pulseira sem tela mais vendida.</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-04</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-04.mp3" length="24102913" type="audio/mpeg"/>
+      <itunes:duration>00:12:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 03/12/2026</title>
+      <description>Novo mapa do Gaia, da ESA, reúne 2,8 bilhões de objetos e acha 23 buracos negros adormecidos; Gemini 4 Live responde em 0,39 segundo e o agente Tarefas do Gemini fica grátis no Brasil; agentes Dots chegam ao ChatGPT Plus; Instagram corta o alcance de conteúdo realista de IA sem aviso; Microsoft e Perplexity relatam ataques feitos com agentes de IA; GTA 6 faz a Steam ter a primeira queda de novembro da história; e a Asus lança no Brasil PCs com o superchip RTX Spark, da Nvidia, por até R$ 49 mil.</description>
+      <itunes:summary>Novo mapa do Gaia, da ESA, reúne 2,8 bilhões de objetos e acha 23 buracos negros adormecidos; Gemini 4 Live responde em 0,39 segundo e o agente Tarefas do Gemini fica grátis no Brasil; agentes Dots chegam ao ChatGPT Plus; Instagram corta o alcance de conteúdo realista de IA sem aviso; Microsoft e Perplexity relatam ataques feitos com agentes de IA; GTA 6 faz a Steam ter a primeira queda de novembro da história; e a Asus lança no Brasil PCs com o superchip RTX Spark, da Nvidia, por até R$ 49 mil.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-03</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-03.mp3" length="24678025" type="audio/mpeg"/>
+      <itunes:duration>00:12:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 02/12/2026</title>
+      <description>Nvidia e SpaceX apresentam o Kyber Galaxy, sistema com 72 GPUs pensado para satélites que funcionam como data centers em órbita; IA da Anthropic acha uma brecha teórica na criptografia pós-quântica, sem risco prático hoje; Apple acusa a OpenAI de ficar com 481 segredos comerciais; Modo IA do Google passa a reservar mesa, alugar carro e fazer compras no Brasil; ataque hacker à Estapar expõe dados de cartões do antigo app Vaga Inteligente; novo Kirby chega ao Switch 2 em 4 de março; e a Insta360 Ace Pro 3 grava em 8K e tem lentes trocáveis.</description>
+      <itunes:summary>Nvidia e SpaceX apresentam o Kyber Galaxy, sistema com 72 GPUs pensado para satélites que funcionam como data centers em órbita; IA da Anthropic acha uma brecha teórica na criptografia pós-quântica, sem risco prático hoje; Apple acusa a OpenAI de ficar com 481 segredos comerciais; Modo IA do Google passa a reservar mesa, alugar carro e fazer compras no Brasil; ataque hacker à Estapar expõe dados de cartões do antigo app Vaga Inteligente; novo Kirby chega ao Switch 2 em 4 de março; e a Insta360 Ace Pro 3 grava em 8K e tem lentes trocáveis.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-02</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-02.mp3" length="25823233" type="audio/mpeg"/>
+      <itunes:duration>00:13:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 01/12/2026</title>
+      <description>Felis, o robô-gato do MIT, cai de pé em 17 de 17 testes com só 6 motores; Anthropic adia em pelo menos seis semanas o treino do próximo Claude; Siri AI passa a usar reportagens de jornais parceiros como AP, BBC e CNN; Google vai deixar manter o histórico de buscas fora do treino de IA; app espião fica seis meses na App Store disfarçado de teste de rede; trilha de GTA 6 é a primeira de um game no topo da Billboard 200; e a Vivo libera ligação pelo 5G (VoNR) no Rio, em Brasília e em Goiânia.</description>
+      <itunes:summary>Felis, o robô-gato do MIT, cai de pé em 17 de 17 testes com só 6 motores; Anthropic adia em pelo menos seis semanas o treino do próximo Claude; Siri AI passa a usar reportagens de jornais parceiros como AP, BBC e CNN; Google vai deixar manter o histórico de buscas fora do treino de IA; app espião fica seis meses na App Store disfarçado de teste de rede; trilha de GTA 6 é a primeira de um game no topo da Billboard 200; e a Vivo libera ligação pelo 5G (VoNR) no Rio, em Brasília e em Goiânia.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-01</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-01.mp3" length="25572457" type="audio/mpeg"/>
+      <itunes:duration>00:13:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 30/11/2026</title>
+      <description>Cão-robô da ETH Zurique e da Apple percorre 10 km nos Alpes; Amazon lança documentos, planilhas e apresentações com agentes no AWS Quick; Tencent lança o Hy3D 3.6, que cria objetos 3D; Red Dead Redemption 2 bate recorde de jogadores no Steam; foguete sul-coreano SEBIT#2 voa com sucesso em Alcântara (MA); Intel leva aumento de resolução de vídeo com IA ao FFmpeg; e o computador do radiotelescópio SKA-Low mira 50 petaflops.</description>
+      <itunes:summary>Cão-robô da ETH Zurique e da Apple percorre 10 km nos Alpes; Amazon lança documentos, planilhas e apresentações com agentes no AWS Quick; Tencent lança o Hy3D 3.6, que cria objetos 3D; Red Dead Redemption 2 bate recorde de jogadores no Steam; foguete sul-coreano SEBIT#2 voa com sucesso em Alcântara (MA); Intel leva aumento de resolução de vídeo com IA ao FFmpeg; e o computador do radiotelescópio SKA-Low mira 50 petaflops.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-11-30</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-11-30.mp3" length="25304963" type="audio/mpeg"/>
+      <itunes:duration>00:13:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 29/11/2026</title>
+      <description>Doze grãos de poeira do Cinturão de Kuiper capturados por um avião da NASA revelam água pesada nos confins do Sistema Solar; Samsung testa o Recompose, que muda o ângulo de fotos já tiradas; Lenovo lança monitor portátil de 24,5 polegadas com bateria; Apple passa a consertar, em vez de trocar, iPhone Duo com tela interna rachada; No Man's Sky ganha imagem mais nítida no PS5 com o QSSR; Fortnite marca para 5 de dezembro o evento que revela o Capitão X; e o RoboOH 2.0, sistema aberto para robôs.</description>
+      <itunes:summary>Doze grãos de poeira do Cinturão de Kuiper capturados por um avião da NASA revelam água pesada nos confins do Sistema Solar; Samsung testa o Recompose, que muda o ângulo de fotos já tiradas; Lenovo lança monitor portátil de 24,5 polegadas com bateria; Apple passa a consertar, em vez de trocar, iPhone Duo com tela interna rachada; No Man's Sky ganha imagem mais nítida no PS5 com o QSSR; Fortnite marca para 5 de dezembro o evento que revela o Capitão X; e o RoboOH 2.0, sistema aberto para robôs.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-11-29</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-11-29.mp3" length="23396562" type="audio/mpeg"/>
+      <itunes:duration>00:12:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
