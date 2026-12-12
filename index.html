@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Antes do Expediente · podcast diário de James Peres</title>
+  <meta name="description" content="Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.">
+  <meta name="theme-color" content="#0F274D">
+  <link rel="canonical" href="http://jamesperes.com/antes-do-expediente/">
+  <link rel="alternate" type="application/rss+xml" title="Antes do Expediente" href="https://jamesperes.github.io/antes-do-expediente/feed.xml">
+  <link rel="icon" href="icon-512.jpg">
+  <link rel="apple-touch-icon" href="icon-512.jpg">
+  <meta property="og:title" content="Antes do Expediente">
+  <meta property="og:description" content="Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.">
+  <meta property="og:image" content="https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg">
+  <meta property="og:url" content="http://jamesperes.com/antes-do-expediente/">
+  <style>
+    :root { --navy:#0F274D; --navy-2:#173462; --red:#C41E3A; --ink:#0F274D; --paper:#F5F7FB; --card:#fff; --muted:#5B6B84; color-scheme: light; }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--paper); color: var(--ink); line-height:1.5; }
+    a { color: inherit; }
+    .hero { background: var(--navy); color:#fff; padding: calc(1.25rem + env(safe-area-inset-top)) 1.25rem 0; }
+    .wrap { max-width: 40rem; margin: 0 auto; }
+    .top { display:flex; justify-content:space-between; align-items:center; font-size:.9rem; }
+    .top a { text-decoration:none; opacity:.85; }
+    .top a:hover { opacity:1; }
+    .show { display:flex; gap:1rem; align-items:center; padding: 1.75rem 0 1.5rem; }
+    .show img { width:6.5rem; height:6.5rem; border-radius:.75rem; flex:none; box-shadow:0 6px 20px rgba(0,0,0,.35); }
+    h1 { font-size: clamp(1.75rem, 7vw, 2.5rem); line-height:1.1; margin:0 0 .35rem; letter-spacing:-.01em; }
+    .tagline { margin:0; opacity:.85; font-size:.95rem; }
+    .topics { background: var(--red); color:#fff; margin: 0 -1.25rem; padding:.65rem 1.25rem; font-size:.85rem; font-weight:600; letter-spacing:.02em; overflow-x:auto; white-space:nowrap; }
+    .topics .wrap span + span::before { content:"•"; margin: 0 .5rem; opacity:.8; }
+    main { padding: 1.25rem; }
+    section { background: var(--card); border-radius: 1rem; padding: 1.25rem; margin: 0 auto 1rem; max-width:40rem; box-shadow: 0 1px 3px rgba(15,39,77,.08); }
+    .kicker { margin:0; color: var(--red); font-weight:700; font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; }
+    h2 { font-size:1.25rem; line-height:1.25; margin:.35rem 0 .25rem; }
+    .meta { margin:0 0 .75rem; color: var(--muted); font-size:.9rem; }
+    audio { width:100%; margin:.25rem 0 .75rem; }
+    .desc { margin:0 0 1rem; font-size:.95rem; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.6rem 1rem; border-radius:999px; font-weight:600; text-decoration:none; border:2px solid var(--navy); background: var(--navy); color:#fff; cursor:pointer; font: inherit; font-weight:600; }
+    .btn.ghost { background:transparent; color: var(--navy); }
+    .btn.red { background: var(--red); border-color: var(--red); }
+    .sub p { margin:.25rem 0 .9rem; color: var(--muted); font-size:.95rem; }
+    .feed { display:flex; gap:.5rem; flex-wrap:wrap; }
+    .feed code { display:block; width:100%; background: var(--paper); padding:.6rem .75rem; border-radius:.5rem; font-size:.8rem; overflow-wrap:anywhere; }
+    .older ul { list-style:none; margin:.5rem 0 0; padding:0; }
+    .older li + li { border-top:1px solid #E3E8F0; }
+    summary { display:flex; justify-content:space-between; gap:1rem; padding:.85rem 0; cursor:pointer; font-weight:600; min-height:44px; }
+    summary .t { color: var(--muted); font-weight:400; }
+    details p { margin:0 0 1rem; font-size:.9rem; }
+    footer { text-align:center; color: var(--muted); font-size:.85rem; padding: 1rem 1.25rem calc(2rem + env(safe-area-inset-bottom)); }
+    footer a { color: var(--navy); }
+    @media (min-width: 40rem) { .show img { width:8.5rem; height:8.5rem; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav class="top"><a href="http://jamesperes.com/">← jamesperes.com</a><a href="https://jamesperes.github.io/antes-do-expediente/feed.xml">RSS</a></nav>
+      <div class="show">
+        <img src="cover-tech.jpg" alt="Capa do podcast Antes do Expediente" width="136" height="136">
+        <div>
+          <h1>Antes do Expediente</h1>
+          <p class="tagline">O resumo diário para ouvir antes de começar o dia, por James Peres.</p>
+        </div>
+      </div>
+    </div>
+    <div class="topics"><div class="wrap"><span>IA</span><span>Lançamentos</span><span>Celulares</span><span>Apps</span><span>Games</span><span>Empresas</span></div></div>
+  </header>
+  <main>
+    <section class="latest" aria-labelledby="ep-title">
+      <p class="kicker">Episódio mais recente · 12 de dezembro de 2026</p>
+      <h2 id="ep-title">Antes do Expediente — 12/12/2026</h2>
+      <p class="meta">13 min 20 s</p>
+      <audio controls preload="metadata" src="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-12.mp3"></audio>
+      <p class="desc">O ChatGPT ganha o GPT-6.3 Astra, que entende vídeo e áudio; o Claude Duet, agente da Anthropic que cuida da sua rotina, chega ao Brasil; o HomeView, da Apple, passa a conversar por voz com ChatGPT, Gemini e Claude; o Xiaomi 18 estreia na China com bateria de 7.250 mAh e duas câmeras de 200 MP; o YouTube libera até três capas por vídeo; o WhatsApp libera figurinhas com som pra todos; e a Nothing lança o Ear (note), fone com estojo gravador e transcrição por IA.</p>
+      <a class="btn ghost" href="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-12.mp3" download>Baixar MP3</a>
+    </section>
+    <section class="sub" aria-labelledby="sub-title">
+      <h2 id="sub-title">Assine o podcast</h2>
+      <p>Cole o endereço do feed no seu app de podcasts (Apple Podcasts, Pocket Casts, Overcast, AntennaPod…).</p>
+      <div class="feed">
+        <code id="feed-url">https://jamesperes.github.io/antes-do-expediente/feed.xml</code>
+        <button class="btn red" type="button" id="copy">Copiar link do feed</button>
+        <a class="btn ghost" href="https://jamesperes.github.io/antes-do-expediente/feed.xml">Abrir RSS</a>
+      </div>
+    </section>
+    <section class="older" aria-labelledby="older-title">
+      <h2 id="older-title">Episódios anteriores</h2>
+      <ul>
+        <li>
+          <details>
+            <summary><span class="d">11 de dezembro de 2026</span><span class="t">12 min 51 s</span></summary>
+            <audio controls preload="none" src="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-11.mp3"></audio>
+            <p>GTA 6 leva Jogo do Ano e oito prêmios no The Game Awards; o Instagram lança presentes brasileiros, como coxinha e capivara, nas lives; o DLC grátis do Hollow Knight Silksong, Sea of Sorrow, sai hoje ao meio-dia; o Huawei Watch 6 chega ao Brasil neste sábado a partir de R$ 1.799 no Pix; a Xiaomi lança óculos inteligentes com câmera 4K e 16 horas de bateria; o Windows 11 ganha busca nova que usa menos memória; e o Google Meet passa a criar vídeos curtos com os melhores momentos das reuniões.</p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary><span class="d">10 de dezembro de 2026</span><span class="t">12 min 52 s</span></summary>
+            <audio controls preload="none" src="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-10.mp3"></audio>
+            <p>Google lança os Gemini Minis, mini agentes de IA para tarefas repetidas; os Dots do ChatGPT ganham e-mail próprio; o Firefox para iPhone ganha VPN grátis embutida; o Windows 11 passa a escolher sozinho entre suspender e hibernar; o YouTube aceita vídeo 3D gravado no iPhone; o Google revela os usos de IA mais buscados pelos brasileiros em 2026; e a Microsoft desiste de ativar o Novo Outlook por padrão em 2027.</p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary><span class="d">9 de dezembro de 2026</span><span class="t">12 min 27 s</span></summary>
+            <audio controls preload="none" src="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-09.mp3"></audio>
+            <p>GTA 6 passa a rodar em smart TVs da Samsung, sem console, pelo Xbox Cloud Gaming; Google lança o Nano Banana 3, que edita cada objeto de uma imagem no Gemini; Instagram ganha aplicativo para smart TVs no Brasil; Canva lança o Cora, assistente de IA que cria posts e apresentações; WhatsApp testa IA para apagar prints e liberar espaço no Android; Nothing lança os fones Ear (note), que gravam e resumem conversas; e a Uber lança a retrospectiva YOUBER 2026, no estilo horóscopo.</p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary><span class="d">8 de dezembro de 2026</span><span class="t">12 min 16 s</span></summary>
+            <audio controls preload="none" src="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-08.mp3"></audio>
+            <p>MacBook Pro com chip M6 chega ao Brasil a partir de R$ 24.999; PlayStation Portal ganha controle dos pais e um modelo com armazenamento interno no Japão; GTA 6 vendeu cerca de 58,5 milhões de cópias, estima a GameDiscoverCo; Google Fotos libera a retrospectiva de 2026; YouTube começa a aparecer no Android Auto; NASA mostra as primeiras imagens do telescópio Roman; e o Kindle ganha notas do autor nos livros.</p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary><span class="d">7 de dezembro de 2026</span><span class="t">12 min 11 s</span></summary>
+            <audio controls preload="none" src="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-07.mp3"></audio>
+            <p>Motorola Signature 27 aguenta 34 horas longe da tomada em teste e chega às lojas amanhã, a partir de R$ 9.890; YouTube tira músicas feitas 100% por IA dos pagamentos das assinaturas e passa a detectar vozes cantadas imitadas; NASA mostra hoje, às 17h30, as primeiras imagens do telescópio Roman; Xiaomi 18 estreia dia 10 com duas câmeras de 200 MP; Copilot pede que você entre no novo app até 31/12 para manter as conversas; Microsoft confirma falha que faz o Windows 11 reiniciar sem parar; e morre aos 95 anos James T. Russell, o pai esquecido do CD.</p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary><span class="d">6 de dezembro de 2026</span><span class="t">12 min 19 s</span></summary>
+            <audio controls preload="none" src="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-06.mp3"></audio>
+            <p>Fortnite Infinite: quem vence agora cai direto em outra partida, e o jogo ganha modo em primeira pessoa. OpenAI e Anthropic dizem que suas IAs acharam falhas na criptografia da internet, e o Chrome marca data para abandonar o P-256. Google Antigravity chega a 5 milhões de usuários por semana. Sony vende PS5 recondicionado US$ 100 mais barato nos EUA. Qualcomm quer rodar IA de 100 bilhões de parâmetros no celular até 2028. Raspberry Pi 5 de 16 GB já custa três vezes o preço de lançamento. E o anime de Free Fire estreia em abril, grátis no YouTube, depois da première na CCXP.</p>
+          </details>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>Episódios gerados diariamente · os 7 mais recentes ficam disponíveis.</p>
+    <p><a href="http://jamesperes.com/">James Peres</a></p>
+  </footer>
+  <script>
+    document.getElementById("copy").addEventListener("click", function () {
+      var b = this, u = document.getElementById("feed-url").textContent;
+      (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () {
+        b.textContent = "Link copiado!"; setTimeout(function () { b.textContent = "Copiar link do feed"; }, 2000);
+      }, function () { window.prompt("Copie o link do feed:", u); });
+    });
+  </script>
+</body>
+</html>

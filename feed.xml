@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Antes do Expediente</title>
+    <link>https://jamesperes.github.io/antes-do-expediente/</link>
+    <atom:link href="https://jamesperes.github.io/antes-do-expediente/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</description>
+    <language>pt-BR</language>
+    <podcast:guid>56430a54-3bae-5410-ad2b-8d03f8f2be2c</podcast:guid>
+    <lastBuildDate>Sat, 12 Dec 2026 06:43:38 -0300</lastBuildDate>
+    <itunes:author>James Peres</itunes:author>
+    <itunes:owner>
+      <itunes:name>James Peres</itunes:name>
+      <itunes:email>james.peres.s@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</itunes:summary>
+    <itunes:image href="https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg"/>
+    <image><url>https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg</url><title>Antes do Expediente</title><link>https://jamesperes.github.io/antes-do-expediente/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Antes do Expediente — 12/12/2026</title>
+      <description>O ChatGPT ganha o GPT-6.3 Astra, que entende vídeo e áudio; o Claude Duet, agente da Anthropic que cuida da sua rotina, chega ao Brasil; o HomeView, da Apple, passa a conversar por voz com ChatGPT, Gemini e Claude; o Xiaomi 18 estreia na China com bateria de 7.250 mAh e duas câmeras de 200 MP; o YouTube libera até três capas por vídeo; o WhatsApp libera figurinhas com som pra todos; e a Nothing lança o Ear (note), fone com estojo gravador e transcrição por IA.</description>
+      <itunes:summary>O ChatGPT ganha o GPT-6.3 Astra, que entende vídeo e áudio; o Claude Duet, agente da Anthropic que cuida da sua rotina, chega ao Brasil; o HomeView, da Apple, passa a conversar por voz com ChatGPT, Gemini e Claude; o Xiaomi 18 estreia na China com bateria de 7.250 mAh e duas câmeras de 200 MP; o YouTube libera até três capas por vídeo; o WhatsApp libera figurinhas com som pra todos; e a Nothing lança o Ear (note), fone com estojo gravador e transcrição por IA.</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-12</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-12.mp3" length="25596699" type="audio/mpeg"/>
+      <itunes:duration>00:13:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 11/12/2026</title>
+      <description>GTA 6 leva Jogo do Ano e oito prêmios no The Game Awards; o Instagram lança presentes brasileiros, como coxinha e capivara, nas lives; o DLC grátis do Hollow Knight Silksong, Sea of Sorrow, sai hoje ao meio-dia; o Huawei Watch 6 chega ao Brasil neste sábado a partir de R$ 1.799 no Pix; a Xiaomi lança óculos inteligentes com câmera 4K e 16 horas de bateria; o Windows 11 ganha busca nova que usa menos memória; e o Google Meet passa a criar vídeos curtos com os melhores momentos das reuniões.</description>
+      <itunes:summary>GTA 6 leva Jogo do Ano e oito prêmios no The Game Awards; o Instagram lança presentes brasileiros, como coxinha e capivara, nas lives; o DLC grátis do Hollow Knight Silksong, Sea of Sorrow, sai hoje ao meio-dia; o Huawei Watch 6 chega ao Brasil neste sábado a partir de R$ 1.799 no Pix; a Xiaomi lança óculos inteligentes com câmera 4K e 16 horas de bateria; o Windows 11 ganha busca nova que usa menos memória; e o Google Meet passa a criar vídeos curtos com os melhores momentos das reuniões.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-11</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-11.mp3" length="24669666" type="audio/mpeg"/>
+      <itunes:duration>00:12:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 10/12/2026</title>
+      <description>Google lança os Gemini Minis, mini agentes de IA para tarefas repetidas; os Dots do ChatGPT ganham e-mail próprio; o Firefox para iPhone ganha VPN grátis embutida; o Windows 11 passa a escolher sozinho entre suspender e hibernar; o YouTube aceita vídeo 3D gravado no iPhone; o Google revela os usos de IA mais buscados pelos brasileiros em 2026; e a Microsoft desiste de ativar o Novo Outlook por padrão em 2027.</description>
+      <itunes:summary>Google lança os Gemini Minis, mini agentes de IA para tarefas repetidas; os Dots do ChatGPT ganham e-mail próprio; o Firefox para iPhone ganha VPN grátis embutida; o Windows 11 passa a escolher sozinho entre suspender e hibernar; o YouTube aceita vídeo 3D gravado no iPhone; o Google revela os usos de IA mais buscados pelos brasileiros em 2026; e a Microsoft desiste de ativar o Novo Outlook por padrão em 2027.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-10</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-10.mp3" length="24713969" type="audio/mpeg"/>
+      <itunes:duration>00:12:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 09/12/2026</title>
+      <description>GTA 6 passa a rodar em smart TVs da Samsung, sem console, pelo Xbox Cloud Gaming; Google lança o Nano Banana 3, que edita cada objeto de uma imagem no Gemini; Instagram ganha aplicativo para smart TVs no Brasil; Canva lança o Cora, assistente de IA que cria posts e apresentações; WhatsApp testa IA para apagar prints e liberar espaço no Android; Nothing lança os fones Ear (note), que gravam e resumem conversas; e a Uber lança a retrospectiva YOUBER 2026, no estilo horóscopo.</description>
+      <itunes:summary>GTA 6 passa a rodar em smart TVs da Samsung, sem console, pelo Xbox Cloud Gaming; Google lança o Nano Banana 3, que edita cada objeto de uma imagem no Gemini; Instagram ganha aplicativo para smart TVs no Brasil; Canva lança o Cora, assistente de IA que cria posts e apresentações; WhatsApp testa IA para apagar prints e liberar espaço no Android; Nothing lança os fones Ear (note), que gravam e resumem conversas; e a Uber lança a retrospectiva YOUBER 2026, no estilo horóscopo.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-09</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-09.mp3" length="23911488" type="audio/mpeg"/>
+      <itunes:duration>00:12:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 08/12/2026</title>
+      <description>MacBook Pro com chip M6 chega ao Brasil a partir de R$ 24.999; PlayStation Portal ganha controle dos pais e um modelo com armazenamento interno no Japão; GTA 6 vendeu cerca de 58,5 milhões de cópias, estima a GameDiscoverCo; Google Fotos libera a retrospectiva de 2026; YouTube começa a aparecer no Android Auto; NASA mostra as primeiras imagens do telescópio Roman; e o Kindle ganha notas do autor nos livros.</description>
+      <itunes:summary>MacBook Pro com chip M6 chega ao Brasil a partir de R$ 24.999; PlayStation Portal ganha controle dos pais e um modelo com armazenamento interno no Japão; GTA 6 vendeu cerca de 58,5 milhões de cópias, estima a GameDiscoverCo; Google Fotos libera a retrospectiva de 2026; YouTube começa a aparecer no Android Auto; NASA mostra as primeiras imagens do telescópio Roman; e o Kindle ganha notas do autor nos livros.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-08</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-08.mp3" length="23562910" type="audio/mpeg"/>
+      <itunes:duration>00:12:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 07/12/2026</title>
+      <description>Motorola Signature 27 aguenta 34 horas longe da tomada em teste e chega às lojas amanhã, a partir de R$ 9.890; YouTube tira músicas feitas 100% por IA dos pagamentos das assinaturas e passa a detectar vozes cantadas imitadas; NASA mostra hoje, às 17h30, as primeiras imagens do telescópio Roman; Xiaomi 18 estreia dia 10 com duas câmeras de 200 MP; Copilot pede que você entre no novo app até 31/12 para manter as conversas; Microsoft confirma falha que faz o Windows 11 reiniciar sem parar; e morre aos 95 anos James T. Russell, o pai esquecido do CD.</description>
+      <itunes:summary>Motorola Signature 27 aguenta 34 horas longe da tomada em teste e chega às lojas amanhã, a partir de R$ 9.890; YouTube tira músicas feitas 100% por IA dos pagamentos das assinaturas e passa a detectar vozes cantadas imitadas; NASA mostra hoje, às 17h30, as primeiras imagens do telescópio Roman; Xiaomi 18 estreia dia 10 com duas câmeras de 200 MP; Copilot pede que você entre no novo app até 31/12 para manter as conversas; Microsoft confirma falha que faz o Windows 11 reiniciar sem parar; e morre aos 95 anos James T. Russell, o pai esquecido do CD.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-07</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-07.mp3" length="23383187" type="audio/mpeg"/>
+      <itunes:duration>00:12:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 06/12/2026</title>
+      <description>Fortnite Infinite: quem vence agora cai direto em outra partida, e o jogo ganha modo em primeira pessoa. OpenAI e Anthropic dizem que suas IAs acharam falhas na criptografia da internet, e o Chrome marca data para abandonar o P-256. Google Antigravity chega a 5 milhões de usuários por semana. Sony vende PS5 recondicionado US$ 100 mais barato nos EUA. Qualcomm quer rodar IA de 100 bilhões de parâmetros no celular até 2028. Raspberry Pi 5 de 16 GB já custa três vezes o preço de lançamento. E o anime de Free Fire estreia em abril, grátis no YouTube, depois da première na CCXP.</description>
+      <itunes:summary>Fortnite Infinite: quem vence agora cai direto em outra partida, e o jogo ganha modo em primeira pessoa. OpenAI e Anthropic dizem que suas IAs acharam falhas na criptografia da internet, e o Chrome marca data para abandonar o P-256. Google Antigravity chega a 5 milhões de usuários por semana. Sony vende PS5 recondicionado US$ 100 mais barato nos EUA. Qualcomm quer rodar IA de 100 bilhões de parâmetros no celular até 2028. Raspberry Pi 5 de 16 GB já custa três vezes o preço de lançamento. E o anime de Free Fire estreia em abril, grátis no YouTube, depois da première na CCXP.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-06</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-06.mp3" length="23633127" type="audio/mpeg"/>
+      <itunes:duration>00:12:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
