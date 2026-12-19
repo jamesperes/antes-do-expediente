@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Antes do Expediente</title>
+    <link>https://jamesperes.github.io/antes-do-expediente/</link>
+    <atom:link href="https://jamesperes.github.io/antes-do-expediente/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</description>
+    <language>pt-BR</language>
+    <podcast:guid>56430a54-3bae-5410-ad2b-8d03f8f2be2c</podcast:guid>
+    <lastBuildDate>Sat, 19 Dec 2026 06:45:23 -0300</lastBuildDate>
+    <itunes:author>James Peres</itunes:author>
+    <itunes:owner>
+      <itunes:name>James Peres</itunes:name>
+      <itunes:email>james.peres.s@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</itunes:summary>
+    <itunes:image href="https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg"/>
+    <image><url>https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg</url><title>Antes do Expediente</title><link>https://jamesperes.github.io/antes-do-expediente/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Antes do Expediente — Sábado, 19/12/2026</title>
+      <description>ShopeeVIP+ chega ao Brasil com YouTube Premium por R$ 19,90; ChatGPT ganha Live-1.2 com vídeo em tempo real e Skydive no Windows; Google lança Gemini Helium 40% mais econômico; Microsoft garante suporte ao Outlook clássico até 2035; PS5 bate 100 milhões e Sony não tem pressa pro PS6; Apple declara iPhone XS Max e 6s Plus obsoletos; Xiaomi lança coifa inteligente que detecta vazamento de gás.</description>
+      <itunes:summary>ShopeeVIP+ chega ao Brasil com YouTube Premium por R$ 19,90; ChatGPT ganha Live-1.2 com vídeo em tempo real e Skydive no Windows; Google lança Gemini Helium 40% mais econômico; Microsoft garante suporte ao Outlook clássico até 2035; PS5 bate 100 milhões e Sony não tem pressa pro PS6; Apple declara iPhone XS Max e 6s Plus obsoletos; Xiaomi lança coifa inteligente que detecta vazamento de gás.</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-19</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-19.mp3" length="26527076" type="audio/mpeg"/>
+      <itunes:duration>00:13:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>18/12 — ChatGPT no Apple Watch, YouTube Premium, Google Busca, Netflix nas Copas e mais</title>
+      <description>As 7 principais notícias de tecnologia desta sexta-feira, 18 de dezembro de 2026: ChatGPT chega ao Apple Watch com agentes Dots; YouTube Premium ganha feeds personalizados e Modo Rua no iPhone; Google passa a exigir login após 30 resultados na Busca; Netflix compra direitos das Copas de 2030 e 2034 nos EUA; Spotify testa upload de áudios próprios na nuvem no Brasil; Claro entra no Muse, a IA da Meta; e Roblox estreia em torneio mundial entre seleções com prêmio acima de R$ 1,4 milhão.</description>
+      <itunes:summary>As 7 principais notícias de tecnologia desta sexta-feira, 18 de dezembro de 2026: ChatGPT chega ao Apple Watch com agentes Dots; YouTube Premium ganha feeds personalizados e Modo Rua no iPhone; Google passa a exigir login após 30 resultados na Busca; Netflix compra direitos das Copas de 2030 e 2034 nos EUA; Spotify testa upload de áudios próprios na nuvem no Brasil; Claro entra no Muse, a IA da Meta; e Roblox estreia em torneio mundial entre seleções com prêmio acima de R$ 1,4 milhão.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-18</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-18.mp3" length="27612098" type="audio/mpeg"/>
+      <itunes:duration>00:14:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 17/12/2026</title>
+      <description>As 7 notícias de tecnologia de quinta, 17/12/2026: Midea lança no Brasil lava e seca de 3 tambores por cerca de R$ 9 mil; Muse, a IA da Meta, passa a conversar por voz em português; LG mostra TV de 116 polegadas com LED ciano, a quarta cor; Samsung detalha o UFS 5.0, armazenamento de celular de 10,8 GB/s; Photoshop ganha botão que desliga a IA generativa; Claude cria widgets personalizados no iPhone e no Android; Microsoft Edge suspende abas paradas 8 vezes mais rápido.</description>
+      <itunes:summary>As 7 notícias de tecnologia de quinta, 17/12/2026: Midea lança no Brasil lava e seca de 3 tambores por cerca de R$ 9 mil; Muse, a IA da Meta, passa a conversar por voz em português; LG mostra TV de 116 polegadas com LED ciano, a quarta cor; Samsung detalha o UFS 5.0, armazenamento de celular de 10,8 GB/s; Photoshop ganha botão que desliga a IA generativa; Claude cria widgets personalizados no iPhone e no Android; Microsoft Edge suspende abas paradas 8 vezes mais rápido.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-17</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-17.mp3" length="23294580" type="audio/mpeg"/>
+      <itunes:duration>00:12:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 16/12/2026</title>
+      <description>As 7 notícias de tecnologia de quarta, 16/12/2026: Gemini passa a usar o Mac por você, agora também de graça; Apple Music lança o Selfie Sing, karaokê com a câmera frontal; Google lança o Lyria 4, IA de música que aceita melodia cantarolada; Nvidia lança o Nemotron 3.5 Decision, IA que decide sem escrever texto; Xbox refaz o app do PC e ele abre em 1,7 segundo; WhatsApp deixa usar o mesmo tema para todos na conversa; Motorola marca para 6 de janeiro o novo dobrável formato passaporte.</description>
+      <itunes:summary>As 7 notícias de tecnologia de quarta, 16/12/2026: Gemini passa a usar o Mac por você, agora também de graça; Apple Music lança o Selfie Sing, karaokê com a câmera frontal; Google lança o Lyria 4, IA de música que aceita melodia cantarolada; Nvidia lança o Nemotron 3.5 Decision, IA que decide sem escrever texto; Xbox refaz o app do PC e ele abre em 1,7 segundo; WhatsApp deixa usar o mesmo tema para todos na conversa; Motorola marca para 6 de janeiro o novo dobrável formato passaporte.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-16</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-16.mp3" length="23190926" type="audio/mpeg"/>
+      <itunes:duration>00:12:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 15/12/2026</title>
+      <description>Terça-feira, 15 de dezembro: o iOS 27.3 chega com uma Siri que faz tarefas nos apps (e em português), o agente gratuito do Gemini, o Skydive que deixa o ChatGPT usar o Mac por voz, os widgets criados pelo Claude, o fone moto buds 2 ultra com som Bose no Brasil, Geralt fora do controle do jogador em The Witcher 4 e o rosto de tela da LG para robôs humanoides.</description>
+      <itunes:summary>Terça-feira, 15 de dezembro: o iOS 27.3 chega com uma Siri que faz tarefas nos apps (e em português), o agente gratuito do Gemini, o Skydive que deixa o ChatGPT usar o Mac por voz, os widgets criados pelo Claude, o fone moto buds 2 ultra com som Bose no Brasil, Geralt fora do controle do jogador em The Witcher 4 e o rosto de tela da LG para robôs humanoides.</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-15</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-15.mp3" length="23538668" type="audio/mpeg"/>
+      <itunes:duration>00:12:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 14/12/2026</title>
+      <description>Segunda-feira, 14 de dezembro: o teste do ChatGPT Dot contra o Meta Muse, videogames que distraem agentes de IA, o Pocket-iOS rodando dentro do celular do GTA 6, o vazamento das câmeras do Galaxy S27 Pro, o leitor de e-book Boox Picco, sete dicas para usar o ChatGPT no Android e por que nenhum app transforma o celular em câmera térmica.</description>
+      <itunes:summary>Segunda-feira, 14 de dezembro: o teste do ChatGPT Dot contra o Meta Muse, videogames que distraem agentes de IA, o Pocket-iOS rodando dentro do celular do GTA 6, o vazamento das câmeras do Galaxy S27 Pro, o leitor de e-book Boox Picco, sete dicas para usar o ChatGPT no Android e por que nenhum app transforma o celular em câmera térmica.</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-14</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-14.mp3" length="25287409" type="audio/mpeg"/>
+      <itunes:duration>00:13:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 13/12/2026</title>
+      <description>Teste de dois meses do iPhone Duo, o primeiro dobrável da Apple, que custa a partir de R$ 21.999 e pesa 254 gramas; o Gemini Live ganha visual novo e deixa você falar e digitar ao mesmo tempo; a Positivo lança o tablet Vision Tab 10 por R$ 999; depois do Spotify Wrapped, Apple Music, Amazon, Duolingo e Google Fotos também têm resumos do ano; a Doogee mostra o Pano X Max, celular de tela larga e câmera de 200 MP; o Google Maps tem mapa interno de shoppings e aeroportos; e o Skylight Buddy é um gadget que transforma a rotina das crianças em jogo.</description>
+      <itunes:summary>Teste de dois meses do iPhone Duo, o primeiro dobrável da Apple, que custa a partir de R$ 21.999 e pesa 254 gramas; o Gemini Live ganha visual novo e deixa você falar e digitar ao mesmo tempo; a Positivo lança o tablet Vision Tab 10 por R$ 999; depois do Spotify Wrapped, Apple Music, Amazon, Duolingo e Google Fotos também têm resumos do ano; a Doogee mostra o Pano X Max, celular de tela larga e câmera de 200 MP; o Google Maps tem mapa interno de shoppings e aeroportos; e o Skylight Buddy é um gadget que transforma a rotina das crianças em jogo.</itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-13</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-13.mp3" length="23430834" type="audio/mpeg"/>
+      <itunes:duration>00:12:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
