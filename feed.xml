@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Antes do Expediente</title>
+    <link>https://jamesperes.github.io/antes-do-expediente/</link>
+    <atom:link href="https://jamesperes.github.io/antes-do-expediente/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</description>
+    <language>pt-BR</language>
+    <podcast:guid>56430a54-3bae-5410-ad2b-8d03f8f2be2c</podcast:guid>
+    <lastBuildDate>Sat, 26 Dec 2026 06:56:25 -0300</lastBuildDate>
+    <itunes:author>James Peres</itunes:author>
+    <itunes:owner>
+      <itunes:name>James Peres</itunes:name>
+      <itunes:email>james.peres.s@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</itunes:summary>
+    <itunes:image href="https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg"/>
+    <image><url>https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg</url><title>Antes do Expediente</title><link>https://jamesperes.github.io/antes-do-expediente/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Antes do Expediente — Sábado, 26/12/2026</title>
+      <description>Paint e Bloco de Notas pedem assinatura para usar IA; seis Galaxy têm atualização no Brasil; X libera artigos longos para contas gratuitas; Xbox Series S vira portátil e roda GTA 6; Nasa prepara três drones para voar na Lua; TCL vai mostrar monitor SQD Mini LED na CES; e uma voz de IA cabe inteira em um QR code.</description>
+      <itunes:summary>Paint e Bloco de Notas pedem assinatura para usar IA; seis Galaxy têm atualização no Brasil; X libera artigos longos para contas gratuitas; Xbox Series S vira portátil e roda GTA 6; Nasa prepara três drones para voar na Lua; TCL vai mostrar monitor SQD Mini LED na CES; e uma voz de IA cabe inteira em um QR code.</itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-26</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-26.mp3" length="23998423" type="audio/mpeg"/>
+      <itunes:duration>00:12:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — Sexta-feira, 25/12/2026</title>
+      <description>Sea of Stars: Sunset Edition de graça na Epic Games até as 13h de hoje; WhatsApp começa a ganhar criptografia pós-quântica; Windows 11 terá acesso direto ao SSD na versão 27H2; YouTube Music ganha capa em tela cheia e itens fixados na Biblioteca; IA ajuda a acelerar processadores antigos da AMD; Curiosity vira a missão mais longa na superfície de Marte; Rabbit R1 recebe o OS3.</description>
+      <itunes:summary>Sea of Stars: Sunset Edition de graça na Epic Games até as 13h de hoje; WhatsApp começa a ganhar criptografia pós-quântica; Windows 11 terá acesso direto ao SSD na versão 27H2; YouTube Music ganha capa em tela cheia e itens fixados na Biblioteca; IA ajuda a acelerar processadores antigos da AMD; Curiosity vira a missão mais longa na superfície de Marte; Rabbit R1 recebe o OS3.</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-25</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-25.mp3" length="26393329" type="audio/mpeg"/>
+      <itunes:duration>00:13:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — Quinta-feira, 24/12/2026</title>
+      <description>Geladeira da Samsung ganha 62 litros sem crescer por fora; Tesla entrega o primeiro Cybercab a um comprador; Nuuvem aluga PC gamer por hora; Silksong terá segunda expansão grátis em 2027; celular de 99 dólares vem com só seis apps; Gemini busca nas mensagens antigas do Google Mensagens; e a LG muda a tela inicial das TVs de 2027.</description>
+      <itunes:summary>Geladeira da Samsung ganha 62 litros sem crescer por fora; Tesla entrega o primeiro Cybercab a um comprador; Nuuvem aluga PC gamer por hora; Silksong terá segunda expansão grátis em 2027; celular de 99 dólares vem com só seis apps; Gemini busca nas mensagens antigas do Google Mensagens; e a LG muda a tela inicial das TVs de 2027.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-24</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-24.mp3" length="24199879" type="audio/mpeg"/>
+      <itunes:duration>00:12:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — Quarta-feira, 23/12/2026</title>
+      <description>As 7 notícias de tecnologia de quarta, 23/12/2026: carro voador da Eve, da Embraer, completa a transição e voa como avião a 157 km/h; Google Play passa a vender vales-presente de lojas no Brasil, com descontos de até 20%; Starship volta inteira pela primeira vez; filme de Zelda ganha trailer e estreia no Brasil em 29 de abril de 2027; Oppo confirma celular com bateria de 12.000 mAh; ChatGPT leva o histórico de conversas para Word, Excel e PowerPoint; Deezer ganha filtro que esconde da busca músicas feitas por IA.</description>
+      <itunes:summary>As 7 notícias de tecnologia de quarta, 23/12/2026: carro voador da Eve, da Embraer, completa a transição e voa como avião a 157 km/h; Google Play passa a vender vales-presente de lojas no Brasil, com descontos de até 20%; Starship volta inteira pela primeira vez; filme de Zelda ganha trailer e estreia no Brasil em 29 de abril de 2027; Oppo confirma celular com bateria de 12.000 mAh; ChatGPT leva o histórico de conversas para Word, Excel e PowerPoint; Deezer ganha filtro que esconde da busca músicas feitas por IA.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-23</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-23.mp3" length="24662978" type="audio/mpeg"/>
+      <itunes:duration>00:12:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — Terça-feira, 22/12/2026</title>
+      <description>Alexa+ chega de graça a mais gente no Brasil, mesmo sem Prime; Claude Sonnet 5.6 vira padrão no plano grátis; Samsung oficializa o chip Exynos 2700; Positivo lança tablet do Harry Potter com caneta em forma de varinha; Starship é vista no céu do Nordeste; Google lança o app do Antigravity; e a Meta apresenta a Muse Network, em que assistentes de IA combinam planos entre si.</description>
+      <itunes:summary>Alexa+ chega de graça a mais gente no Brasil, mesmo sem Prime; Claude Sonnet 5.6 vira padrão no plano grátis; Samsung oficializa o chip Exynos 2700; Positivo lança tablet do Harry Potter com caneta em forma de varinha; Starship é vista no céu do Nordeste; Google lança o app do Antigravity; e a Meta apresenta a Muse Network, em que assistentes de IA combinam planos entre si.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-22</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-22.mp3" length="25622612" type="audio/mpeg"/>
+      <itunes:duration>00:13:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — Segunda-feira, 21/12/2026</title>
+      <description>WhatsApp começa a liberar os Zaps, fotos e vídeos instantâneos que somem em 24 horas; Apple marca com o SynthID fotos criadas ou editadas com IA; OpenAI afirma que modelo interno resolveu a conjectura de Birch e Swinnerton-Dyer; Xiaomi lança o projetor Redmi Projector 5 Pro com telas de até 120 polegadas; WeRide inicia produção do primeiro robotáxi com volante à direita feito em fábrica; Amazon fecha acordo com a Zipline para entregas por drone; Grok Build roda agentes de IA em Macs virtuais para criar apps de iPhone.</description>
+      <itunes:summary>WhatsApp começa a liberar os Zaps, fotos e vídeos instantâneos que somem em 24 horas; Apple marca com o SynthID fotos criadas ou editadas com IA; OpenAI afirma que modelo interno resolveu a conjectura de Birch e Swinnerton-Dyer; Xiaomi lança o projetor Redmi Projector 5 Pro com telas de até 120 polegadas; WeRide inicia produção do primeiro robotáxi com volante à direita feito em fábrica; Amazon fecha acordo com a Zipline para entregas por drone; Grok Build roda agentes de IA em Macs virtuais para criar apps de iPhone.</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-21</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-21.mp3" length="27121414" type="audio/mpeg"/>
+      <itunes:duration>00:14:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — Domingo, 20/12/2026</title>
+      <description>Call of Duty: Modern Warfare 4 grátis até segunda (21/12) às 15h; 007 First Light terá sequência da IO Interactive; Xbox e Skydance anunciam filme de Halo e série de Warcraft; Apple CarPlay chega a 10 apps de chatbots de IA; Lossless Scaling 3.3 com LSFG 4.0; Huawei Service Month com mão de obra grátis no Brasil até 10/01; Redmi confirma bateria de 10.080 mAh no Redmi Note 18 Pro Max.</description>
+      <itunes:summary>Call of Duty: Modern Warfare 4 grátis até segunda (21/12) às 15h; 007 First Light terá sequência da IO Interactive; Xbox e Skydance anunciam filme de Halo e série de Warcraft; Apple CarPlay chega a 10 apps de chatbots de IA; Lossless Scaling 3.3 com LSFG 4.0; Huawei Service Month com mão de obra grátis no Brasil até 10/01; Redmi confirma bateria de 10.080 mAh no Redmi Note 18 Pro Max.</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-20</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-20.mp3" length="24690563" type="audio/mpeg"/>
+      <itunes:duration>00:12:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
