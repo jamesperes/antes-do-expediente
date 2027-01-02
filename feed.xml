@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Antes do Expediente</title>
+    <link>https://jamesperes.github.io/antes-do-expediente/</link>
+    <atom:link href="https://jamesperes.github.io/antes-do-expediente/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</description>
+    <language>pt-BR</language>
+    <podcast:guid>56430a54-3bae-5410-ad2b-8d03f8f2be2c</podcast:guid>
+    <lastBuildDate>Sat, 02 Jan 2027 06:45:10 -0300</lastBuildDate>
+    <itunes:author>James Peres</itunes:author>
+    <itunes:owner>
+      <itunes:name>James Peres</itunes:name>
+      <itunes:email>james.peres.s@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>Antes do Expediente: as 7 principais notícias de tecnologia do dia em uns 15 minutos, num papo leve pra ouvir antes de começar o trabalho. IA, lançamentos, celulares, apps, games e empresas de tecnologia, todo dia de manhã.</itunes:summary>
+    <itunes:image href="https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg"/>
+    <image><url>https://jamesperes.github.io/antes-do-expediente/cover-tech.jpg</url><title>Antes do Expediente</title><link>https://jamesperes.github.io/antes-do-expediente/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Antes do Expediente — 02/01/2027</title>
+      <description>No Antes do Expediente deste sábado, 02/01/2027: Google aumenta preços da linha Pixel 11 em até US$ 350; Gmail encerra dois recursos para outras contas de e-mail em janeiro; Xiaomi confirma Redmi A8 Pro 5G com bateria de 7.900 mAh; LEAPWATT vai mostrar câmera robótica para filmar a família; Intel Arc B580 ganha até 44% de desempenho em jogos no Linux; Arcee AI libera dois novos modelos de IA com pesos abertos; DOOGEE apresenta sete celulares com telas mais largas.</description>
+      <itunes:summary>No Antes do Expediente deste sábado, 02/01/2027: Google aumenta preços da linha Pixel 11 em até US$ 350; Gmail encerra dois recursos para outras contas de e-mail em janeiro; Xiaomi confirma Redmi A8 Pro 5G com bateria de 7.900 mAh; LEAPWATT vai mostrar câmera robótica para filmar a família; Intel Arc B580 ganha até 44% de desempenho em jogos no Linux; Arcee AI libera dois novos modelos de IA com pesos abertos; DOOGEE apresenta sete celulares com telas mais largas.</itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 06:38:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2027-01-02</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2027-01-02.mp3" length="25588340" type="audio/mpeg"/>
+      <itunes:duration>00:13:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 01/01/2027</title>
+      <description>Grok 5 em versão beta; robôs Tesla Optimus Gen 3; novo dobrável da Honor; chave digital da Chevrolet e GMC no iPhone; notebook MSI Katana de 18 polegadas; fim do aplicativo de Star Wars; e relógios ópticos que podem redefinir o segundo.</description>
+      <itunes:summary>Grok 5 em versão beta; robôs Tesla Optimus Gen 3; novo dobrável da Honor; chave digital da Chevrolet e GMC no iPhone; notebook MSI Katana de 18 polegadas; fim do aplicativo de Star Wars; e relógios ópticos que podem redefinir o segundo.</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2027-01-01</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2027-01-01.mp3" length="24857747" type="audio/mpeg"/>
+      <itunes:duration>00:12:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 31/12/2026</title>
+      <description>PlayStation Plus revela 4 jogos de janeiro; ByteDance lança IA que cria mundos 3D; Honor lança tablet compacto de 9.000 mAh; Samsung anuncia seis monitores Odyssey; Volkswagen traz o Up! de volta como elétrico; Google Antigravity passa de 1 milhão de downloads; Steam mostra que jogos antigos dominaram 2026.</description>
+      <itunes:summary>PlayStation Plus revela 4 jogos de janeiro; ByteDance lança IA que cria mundos 3D; Honor lança tablet compacto de 9.000 mAh; Samsung anuncia seis monitores Odyssey; Volkswagen traz o Up! de volta como elétrico; Google Antigravity passa de 1 milhão de downloads; Steam mostra que jogos antigos dominaram 2026.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 06:30:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-31</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-31.mp3" length="26721009" type="audio/mpeg"/>
+      <itunes:duration>00:13:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 30/12/2026</title>
+      <description>LG apresenta notebook de 17 polegadas com 1,57 kg; The Survivalists grátis na Epic até as 13h; Nothing Ear (Note) é homologado no Brasil; Alibaba lança três modelos de IA de voz; TCL lança TV de 115 polegadas; AGIBOT apresenta a robô NORA; China Telecom e ZTE fazem teste de 6G.</description>
+      <itunes:summary>LG apresenta notebook de 17 polegadas com 1,57 kg; The Survivalists grátis na Epic até as 13h; Nothing Ear (Note) é homologado no Brasil; Alibaba lança três modelos de IA de voz; TCL lança TV de 115 polegadas; AGIBOT apresenta a robô NORA; China Telecom e ZTE fazem teste de 6G.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-30</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-30.mp3" length="26764477" type="audio/mpeg"/>
+      <itunes:duration>00:13:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 29/12/2026</title>
+      <description>ChatGPT permite criar e testar apps de iPhone pelo próprio celular; Gmail mantém envio com outros endereços, mas muda importação em janeiro; Huawei Watch Air chega ao Brasil em 2 de fevereiro; 5G chega a 25% dos acessos móveis no Brasil; bug dos AirPods Pro 3 pode ocupar o armazenamento do iPhone; Moore Threads apresenta placa de vídeo com 96 GB; AYANEO apresenta celular gamer com controles deslizantes.</description>
+      <itunes:summary>ChatGPT permite criar e testar apps de iPhone pelo próprio celular; Gmail mantém envio com outros endereços, mas muda importação em janeiro; Huawei Watch Air chega ao Brasil em 2 de fevereiro; 5G chega a 25% dos acessos móveis no Brasil; bug dos AirPods Pro 3 pode ocupar o armazenamento do iPhone; Moore Threads apresenta placa de vídeo com 96 GB; AYANEO apresenta celular gamer com controles deslizantes.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-29</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-29.mp3" length="25207997" type="audio/mpeg"/>
+      <itunes:duration>00:13:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — 28/12/2026</title>
+      <description>Samsung anuncia sensor de 200 MP que capta 36% mais luz; Samsung Display mostra OLED de 1.100 Hz; TVs Samsung de 2027 terão IA agêntica; Monument Valley 3 de graça na Epic até as 13h; Nvidia quer modelos de IA abertos de ponta; Retroid Pocket Flip 3 chega com tela de 120 Hz; WhatsApp testa controle de status em grupos.</description>
+      <itunes:summary>Samsung anuncia sensor de 200 MP que capta 36% mais luz; Samsung Display mostra OLED de 1.100 Hz; TVs Samsung de 2027 terão IA agêntica; Monument Valley 3 de graça na Epic até as 13h; Nvidia quer modelos de IA abertos de ponta; Retroid Pocket Flip 3 chega com tela de 120 Hz; WhatsApp testa controle de status em grupos.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-28</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-28.mp3" length="24168950" type="audio/mpeg"/>
+      <itunes:duration>00:12:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Antes do Expediente — domingo, 27/12/2026</title>
+      <description>Fortnite recebe O Senhor dos Anéis e Sauron vira chefe em 31/12; UNBEATABLE grátis na Epic até as 16h de domingo; Banco do Brasil vende eSIM dos Correios no app; macOS roda em tablet Android da Oppo; PS5 desbloqueado roda Windows 11; LG e Google levam o Gemini à central do carro; Alibaba lança HappyShrimp 2.0.</description>
+      <itunes:summary>Fortnite recebe O Senhor dos Anéis e Sauron vira chefe em 31/12; UNBEATABLE grátis na Epic até as 16h de domingo; Banco do Brasil vende eSIM dos Correios no app; macOS roda em tablet Android da Oppo; PS5 desbloqueado roda Windows 11; LG e Google levam o Gemini à central do carro; Alibaba lança HappyShrimp 2.0.</itunes:summary>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0300</pubDate>
+      <guid isPermaLink="false">briefing-matinal-2026-12-27</guid>
+      <enclosure url="https://op3.dev/e,pg=56430a54-3bae-5410-ad2b-8d03f8f2be2c/jamesperes.github.io/antes-do-expediente/episodes/2026-12-27.mp3" length="28679566" type="audio/mpeg"/>
+      <itunes:duration>00:14:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
